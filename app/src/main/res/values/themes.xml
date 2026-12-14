@@ -1,0 +1,9 @@
+<resources>
+    <!-- Black window shown instantly while the camera starts. -->
+    <style name="Theme.FastQR" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+</resources>

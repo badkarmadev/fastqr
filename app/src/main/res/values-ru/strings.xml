@@ -1,0 +1,10 @@
+<resources>
+    <string name="tile_label">Сканер QR</string>
+    <string name="torch">Фонарик</string>
+    <string name="need_camera">Для сканирования нужен доступ к камере</string>
+    <string name="copied">Скопировано</string>
+    <string name="no_app">Нет приложения для открытия</string>
+    <string name="bad_wifi">Неверный Wi-Fi QR</string>
+    <string name="wifi_connecting">Wi-Fi: %1$s</string>
+    <string name="wifi_manual">Пароль скопирован — выберите сеть</string>
+</resources>

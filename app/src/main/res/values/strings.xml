@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name" translatable="false">FastQR</string>
+    <string name="tile_label">Scan QR</string>
+    <string name="torch">Flashlight</string>
+    <string name="need_camera">Camera access is needed to scan</string>
+    <string name="copied">Copied</string>
+    <string name="no_app">No app can open this</string>
+    <string name="bad_wifi">Invalid Wi-Fi QR code</string>
+    <string name="wifi_connecting">Wi-Fi: %1$s</string>
+    <string name="wifi_manual">Password copied: pick the network</string>
+</resources>

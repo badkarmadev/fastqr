@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#111"/>
+  <!-- Viewfinder corners and a dot, as on the launcher icon -->
+  <g transform="translate(112 112) scale(16)" fill="#fff">
+    <path d="M0,0h6v2H2v4H0zM12,0h6v6h-2V2h-4zM0,12h2v4h4v2H0zM16,12h2v6h-6v-2h4zM6,6h6v6H6z"/>
+  </g>
+</svg>
